@@ -1,7 +1,7 @@
 import streamlit as st  
 import requests
 import ast
-be_url="https://ai-interview-chatbot-2-14hh.onrender.com"
+be_url="https://ai-interview-chatbot-be.onrender.com"
 st.title("Interview Prepartion Helper Bot")
 with st.form("Details"):
     
