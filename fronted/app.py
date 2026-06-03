@@ -1,7 +1,7 @@
 import streamlit as st  
 import requests
 import ast
-be_url="https://ai-interview-chatbot-1-9weh.onrender.com"
+be_url="https://ai-interview-chatbot-2-14hh.onrender.com"
 st.title("Interview Prepartion Helper Bot")
 with st.form("Details"):
     
@@ -50,7 +50,7 @@ with st.form("Details"):
         st.write(response.status_code)
         if response.status_code == 200:
             res = response.json()  
-            st.subheader(f"📘 Preparation Content: {Topic}")
+            st.subheader(f" Preparation Content: {Topic}")
             content = res["content"]
             content = content.replace("\n\n", "\n\n---\n\n")
             st.markdown(content)
